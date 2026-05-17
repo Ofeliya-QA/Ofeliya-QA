@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi !!! 🧑🏻‍💻
 
-<!--
-**Ofeliya-QA/Ofeliya-QA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EE8838&width=435&lines=I'm+QA+Engineer)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+### About me :sunglasses:
+- В тестировании с 2024 года;
+- Актуализировала 450+ тест-кейсов;
+- Любимый фильм - "Интестеллар";
+- За 2026 прочитала 3 книги;
+- Люблю посещать выставки и галереи, замечаю красивое вокруг  😃:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Language and Tools :wrench:
+![Header](https://img.shields.io/badge/Postman-090909?style=for-the-badge&logo=postman&logoColor=f76935)
+![Header](https://img.shields.io/badge/Swagger-090909?style=for-the-badge&logo=swagger&logoColor=7ede2b)
+![Header](https://img.shields.io/badge/Github-090909?style=for-the-badge&logo=github&logoColor=8cc4d7)
+![Header](https://img.shields.io/badge/MySQL-090909?style=for-the-badge&logo=mysql&logoColor=00618a)
+![Header](https://img.shields.io/badge/DevTools-090909?style=for-the-badge&logo=googlechrome&logoColor=2674f2)
+![Header](https://img.shields.io/badge/CharlesProxy-090909?style=for-the-badge&logo=charlesproxy&logoColor=8cc4d7)
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+
+
+### Follow Me
+
+- [Telegram](https://t.me/Ofeliya)
+
+
+![](https://komarev.com/ghpvc/?username=Ofeliya-QA&color=dc143c)
+
+
+  
